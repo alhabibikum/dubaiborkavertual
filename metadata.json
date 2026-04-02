@@ -1,0 +1,5 @@
+{
+  "name": "Islamic Fashion AI Studio",
+  "description": "An intelligent application for Islamic Fashion. Analyze fabric and craftsmanship, and generate variations with a fixed model.",
+  "requestFramePermissions": []
+}
